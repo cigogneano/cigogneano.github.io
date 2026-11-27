@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cigogneano.twa",
+        "sha256_cert_fingerprints": ["94:EC:C0:D6:C7:E7:35:FD:74:04:82:9B:FC:10:4A:90:CB:A5:9D:3C:A6:29:67:88:EC:7D:57:5D:CA:C0:29:77"]
+      }
+    }]
